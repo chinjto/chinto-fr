@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.4.1
+
+- feat(tools): Add tools area into apache routing
+
 ## v1.4.0
 
 - feat(blog): Add blog page
@@ -11,6 +15,7 @@
 - fix(blog): Externalize Sanity properties
 - feat(blog): Add SEO article
 - fix(env): Deploy PROD env on PROD
+- chore(changelog): Publish v1.4.0
 
 ## v1.3.0
 
